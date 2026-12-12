@@ -9,6 +9,8 @@ def calculate_dot_product(vec1, vec2):
     Returns:
         The dot product of the two vectors.
     """
+    if vec1.shape != vec2.shape:
+        return -1
     return np.dot(vec1, vec2)
 
 
