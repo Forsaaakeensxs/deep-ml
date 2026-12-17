@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:14:35.036Z",
+  "generated_at": "2026-12-17T13:44:33.668Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -157,6 +157,19 @@
       "last_pushed_at": "2026-12-13T23:14:34.753Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:328": {
+      "kind": "problem",
+      "id": "328",
+      "title": "Vector Norms (L1/L2/L-inf) and the Frobenius Norm",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/328",
+      "path": "problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm",
+      "first_solved_at": "2026-12-17T13:44:33.184Z",
+      "last_pushed_at": "2026-12-17T13:44:33.184Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
